@@ -5,8 +5,7 @@ def dfs(start, adj, vis):
     for neigh in adj[start]:
         if not vis[neigh]:
             dfs(neigh, adj, vis)
-
-#Graph
+            
 adj = [
     [1,4],
     [3,4],

@@ -15,8 +15,6 @@ def bfs(start, adj):
             if not visited[neigh]:
                 visited[neigh] = True
                 q.append(neigh)
-
-#Graph
 adj = [
     [1,4],
     [3,4],
